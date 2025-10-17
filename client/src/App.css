@@ -4,6 +4,9 @@
   }
 }
 
+body {
+  background: linear-gradient(0.25turn, #0f77a4, #54ba06, #e3ee0c, #f69d3c);
+}
 .card {
   padding: 2em;
 }

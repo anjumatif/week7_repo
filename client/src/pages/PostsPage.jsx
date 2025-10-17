@@ -7,7 +7,7 @@ export default function PostsPage() {
 
   useEffect(() => {
     async function fetchData() {
-      const res = await fetch("http://localhost:8080/posts");
+      const res = await fetch("https://week7-repo.onrender.com/posts/");
       const data = await res.json();
       console.log(data);
       setPosts(data);
